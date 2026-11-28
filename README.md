@@ -12,7 +12,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open http://localhost:3000/en and use the locale switcher to browse the English and Spanish versions.
+Open http://localhost:3000/ for the English homepage. The `[locale]` route tree is available at `/en` and `/es` during development.
 
 ## Production build
 
@@ -44,7 +44,7 @@ PAGES_SITE_URL=https://claudiaolivasmo.github.io
 Create `.env.local` from `.env.example` and replace the placeholder Formspree IDs with the actual IDs from your Formspree account.
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://www.naturahomes.cr
+NEXT_PUBLIC_SITE_URL=https://naturahomescr.com
 NEXT_PUBLIC_BASE_PATH=
 NEXT_PUBLIC_FORMSPREE_CONTACT_ID=YOUR_CONTACT_FORM_ID
 NEXT_PUBLIC_FORMSPREE_CONSULTATION_ID=YOUR_CONSULTATION_FORM_ID
@@ -61,14 +61,15 @@ Do not add any server-only secrets or admin credentials to the frontend build.
 - Next.js applies `basePath` to framework CSS/JavaScript chunks and `next/link` navigation. Public images, logos, video, posters, and favicon URLs use a shared path helper.
 - `assetPrefix` is intentionally unset; this site serves its Next.js assets from the same origin, not a separate CDN.
 - Pages are prerendered as static HTML at build time.
-- Locale-specific routes remain under `/en` and `/es`.
-- Visiting the deployment root redirects to `/en/`; the Spanish locale remains directly available at `/es/`.
+- English is the default locale and uses unprefixed URLs; Spanish remains under `/es/`.
+- The build maps every generated `/en/` route and its static navigation payloads to the export root. The original `/en/` files are retained for existing shared links; their canonical metadata points to the unprefixed English URLs.
+- GitHub Pages serves the pre-generated static files only. It cannot provide runtime redirects, rewrites, or locale negotiation, so legacy `/en/` URLs remain accessible as duplicate pages with canonical links rather than relying on redirects.
 - Forms submit directly to the relevant Formspree endpoint without server APIs or Next.js route handlers.
 - Hero media is managed manually by editing `data/hero-media.json`; no admin backend or cookies are required.
 
 ## GitHub Pages DNS and custom domain
 
-Use the domain you already own and set the GitHub Pages custom domain to the exact hostname you want to serve (for example `www.naturahomes.cr` or `naturahomes.cr`).
+Use the domain you already own and set the GitHub Pages custom domain to `naturahomescr.com`.
 
 Then configure your DNS at the registrar:
 

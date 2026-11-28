@@ -6,14 +6,14 @@ import { HeroMedia } from "@/components/home/HeroMedia";
 import { ButtonLink } from "@/components/ui/Button";
 import type { Locale } from "@/i18n/routing";
 
-export async function HomeHero({ locale }: { locale: Locale }) {
+export async function HomeHero({ locale, fallback }: { locale: Locale; fallback?: string }) {
   const t = await getTranslations({ locale, namespace: "home.hero" });
   const heroConfig = heroMediaConfig;
 
   return (
     <section className="on-dark relative flex min-h-[100svh] flex-col overflow-hidden bg-ink text-ivory">
       <div className="absolute inset-0 motion-safe:animate-[heroImage_2.4s_cubic-bezier(0.22,1,0.36,1)_both]">
-        <HeroMedia config={heroConfig} fallback={editorial.hero?.src} />
+        <HeroMedia config={heroConfig} fallback={fallback ?? editorial.hero?.src} />
         {/* Gradient keeps headline contrast on any photograph */}
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/30 to-ink/20" />
       </div>
@@ -32,8 +32,8 @@ export async function HomeHero({ locale }: { locale: Locale }) {
               {t("subtitle")}
             </p>
             <div className="flex flex-col gap-3 sm:flex-row md:col-span-6 md:justify-end motion-safe:animate-[heroText_1.4s_0.7s_cubic-bezier(0.22,1,0.36,1)_both]">
-              <ButtonLink href="/vacation-rentals" variant="light" arrow>{t("primaryCta")}</ButtonLink>
-              <ButtonLink href="/property-management" variant="outline-light">{t("secondaryCta")}</ButtonLink>
+              <ButtonLink href="/concierge" variant="light" arrow>{t("primaryCta")}</ButtonLink>
+              <ButtonLink href="/vacation-rentals" variant="outline-light">{t("secondaryCta")}</ButtonLink>
             </div>
           </div>
         </div>

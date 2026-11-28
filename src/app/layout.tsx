@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
 import "./globals.css";
 
-// The <html> and <body> tags live in app/[locale]/layout.tsx so the `lang`
-// attribute always matches the active language.
+// Locale layouts own the document so its `lang` attribute matches the page.
 export default function RootLayout({ children }: { children: ReactNode }) {
   return children;
 }

@@ -1,0 +1,1872 @@
+[
+  {
+    "id": "safari-float-raft",
+    "slug": "safari-float-raft",
+    "published": true,
+    "featured": true,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Peñas Blancas River Safari",
+      "es": "Safari en balsa por el río Peñas Blancas"
+    },
+    "summary": {
+      "en": "A gentle river journey through tropical forest.",
+      "es": "Una travesía tranquila entre bosques tropicales."
+    },
+    "description": {
+      "en": "Float along approximately 10 km of the Peñas Blancas River with a naturalist guide, looking for monkeys, sloths, birds and reptiles. End the outing with a traditional snack and a taste of local chocolate.",
+      "es": "Recorre aproximadamente 10 km del río Peñas Blancas con un guía naturalista, en busca de monos, perezosos, aves y reptiles. Finaliza con una merienda típica y una degustación de chocolate."
+    },
+    "duration": {
+      "en": "4 h 40 min",
+      "es": "4 h 40 min"
+    },
+    "location": "Río Peñas Blancas",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Activity equipment and life jacket",
+        "es": "Equipo de actividad y chaleco salvavidas"
+      },
+      {
+        "en": "Traditional snack at Tita Yolanda’s kitchen",
+        "es": "Merienda típica en la cocina de Tita Yolanda"
+      },
+      {
+        "en": "Chocolate tasting",
+        "es": "Degustación de chocolate"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/hero.webp",
+        "alt": {
+          "en": "Peñas Blancas River Safari",
+          "es": "Safari en balsa por el río Peñas Blancas"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/gallery-01.webp",
+        "alt": {
+          "en": "Peñas Blancas River Safari — photograph 1",
+          "es": "Safari en balsa por el río Peñas Blancas — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/gallery-02.webp",
+        "alt": {
+          "en": "Peñas Blancas River Safari — photograph 2",
+          "es": "Safari en balsa por el río Peñas Blancas — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/gallery-03.webp",
+        "alt": {
+          "en": "Peñas Blancas River Safari — photograph 3",
+          "es": "Safari en balsa por el río Peñas Blancas — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/gallery-04.webp",
+        "alt": {
+          "en": "Peñas Blancas River Safari — photograph 4",
+          "es": "Safari en balsa por el río Peñas Blancas — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/gallery-05.webp",
+        "alt": {
+          "en": "Peñas Blancas River Safari — photograph 5",
+          "es": "Safari en balsa por el río Peñas Blancas — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50 am–12:30 pm / 1:50–6:30 pm",
+        "es": "7:50 a. m.–12:30 p. m. / 1:50–6:30 p. m."
+      },
+      "minimumAge": {
+        "en": "3 years",
+        "es": "3 años"
+      },
+      "whatToBring": {
+        "en": "Reusable water bottle, water shoes, sun protection and a change of clothes.",
+        "es": "Botella reutilizable, zapatos para agua, protección solar y ropa de cambio."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "safari-float-kayak",
+    "slug": "safari-float-kayak",
+    "published": true,
+    "featured": false,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Peñas Blancas Kayak Safari",
+      "es": "Safari en kayak por el río Peñas Blancas"
+    },
+    "summary": {
+      "en": "Discover the river at water level, surrounded by forest.",
+      "es": "Descubre el río desde el agua, rodeado de bosque."
+    },
+    "description": {
+      "en": "Paddle through the quiet stretches of the Peñas Blancas River and observe its riverside wildlife with a guide. A traditional snack and chocolate tasting complete the experience.",
+      "es": "Rema por los tramos tranquilos del río Peñas Blancas y observa su fauna ribereña con un guía. Una merienda típica y degustación de chocolate completan la experiencia."
+    },
+    "duration": {
+      "en": "4 h 40 min",
+      "es": "4 h 40 min"
+    },
+    "location": "Río Peñas Blancas",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Activity equipment and life jacket",
+        "es": "Equipo de actividad y chaleco salvavidas"
+      },
+      {
+        "en": "Traditional snack at Tita Yolanda’s kitchen",
+        "es": "Merienda típica en la cocina de Tita Yolanda"
+      },
+      {
+        "en": "Chocolate tasting",
+        "es": "Degustación de chocolate"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-kayak/hero.webp",
+        "alt": {
+          "en": "Peñas Blancas Kayak Safari",
+          "es": "Safari en kayak por el río Peñas Blancas"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-kayak/gallery-01.webp",
+        "alt": {
+          "en": "Peñas Blancas Kayak Safari — photograph 1",
+          "es": "Safari en kayak por el río Peñas Blancas — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-kayak/gallery-02.webp",
+        "alt": {
+          "en": "Peñas Blancas Kayak Safari — photograph 2",
+          "es": "Safari en kayak por el río Peñas Blancas — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-kayak/gallery-03.webp",
+        "alt": {
+          "en": "Peñas Blancas Kayak Safari — photograph 3",
+          "es": "Safari en kayak por el río Peñas Blancas — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-kayak/gallery-04.webp",
+        "alt": {
+          "en": "Peñas Blancas Kayak Safari — photograph 4",
+          "es": "Safari en kayak por el río Peñas Blancas — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-kayak/gallery-05.webp",
+        "alt": {
+          "en": "Peñas Blancas Kayak Safari — photograph 5",
+          "es": "Safari en kayak por el río Peñas Blancas — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50 am–12:30 pm / 1:50–6:30 pm",
+        "es": "7:50 a. m.–12:30 p. m. / 1:50–6:30 p. m."
+      },
+      "minimumAge": {
+        "en": "5 years",
+        "es": "5 años"
+      },
+      "whatToBring": {
+        "en": "Reusable water bottle, water shoes, sun protection and a change of clothes.",
+        "es": "Botella reutilizable, zapatos para agua, protección solar y ropa de cambio."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "white-water-rafting",
+    "slug": "white-water-rafting",
+    "published": true,
+    "featured": false,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Sarapiquí White Water Rafting",
+      "es": "Rafting en el río Sarapiquí"
+    },
+    "summary": {
+      "en": "Class II–III rapids and a day of river adventure.",
+      "es": "Rápidos clase II–III y un día de aventura acuática."
+    },
+    "description": {
+      "en": "After a safety briefing, descend approximately 13 km of the Sarapiquí River, alternating lively rapids with calmer stretches. Pause for tropical fruit and finish with a traditional lunch.",
+      "es": "Tras una charla de seguridad, desciende aproximadamente 13 km del río Sarapiquí entre rápidos y tramos tranquilos. Haz una pausa para disfrutar frutas tropicales y termina con un almuerzo típico."
+    },
+    "duration": {
+      "en": "7 hours",
+      "es": "7 horas"
+    },
+    "location": "Río Sarapiquí, La Virgen",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Activity equipment and life jacket",
+        "es": "Equipo de actividad y chaleco salvavidas"
+      },
+      {
+        "en": "Tropical fruits",
+        "es": "Frutas tropicales"
+      },
+      {
+        "en": "Traditional Costa Rican lunch",
+        "es": "Almuerzo típico costarricense"
+      },
+      {
+        "en": "Towel and one beverage",
+        "es": "Toalla y una bebida"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/white-water-rafting/hero.webp",
+        "alt": {
+          "en": "Sarapiquí White Water Rafting",
+          "es": "Rafting en el río Sarapiquí"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/white-water-rafting/gallery-01.webp",
+        "alt": {
+          "en": "Sarapiquí White Water Rafting — photograph 1",
+          "es": "Rafting en el río Sarapiquí — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/white-water-rafting/gallery-02.webp",
+        "alt": {
+          "en": "Sarapiquí White Water Rafting — photograph 2",
+          "es": "Rafting en el río Sarapiquí — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/white-water-rafting/gallery-03.webp",
+        "alt": {
+          "en": "Sarapiquí White Water Rafting — photograph 3",
+          "es": "Rafting en el río Sarapiquí — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/white-water-rafting/gallery-04.webp",
+        "alt": {
+          "en": "Sarapiquí White Water Rafting — photograph 4",
+          "es": "Rafting en el río Sarapiquí — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/white-water-rafting/gallery-05.webp",
+        "alt": {
+          "en": "Sarapiquí White Water Rafting — photograph 5",
+          "es": "Rafting en el río Sarapiquí — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "8:30 am–3:30 pm",
+        "es": "8:30 a. m.–3:30 p. m."
+      },
+      "minimumAge": {
+        "en": "7 years",
+        "es": "7 años"
+      },
+      "whatToBring": {
+        "en": "Reusable water bottle, water shoes, sun protection and a change of clothes.",
+        "es": "Botella reutilizable, zapatos para agua, protección solar y ropa de cambio."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "cano-negro",
+    "slug": "cano-negro",
+    "published": true,
+    "featured": false,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Caño Negro Wildlife Boat Trip",
+      "es": "Safari en bote por Caño Negro"
+    },
+    "summary": {
+      "en": "Explore the Río Frío and the wildlife of northern Costa Rica.",
+      "es": "Explora el río Frío y la vida silvestre del norte de Costa Rica."
+    },
+    "description": {
+      "en": "Travel through rural landscapes before boarding a boat for a roughly two-hour exploration of the Río Frío near Caño Negro. Look for waterbirds, monkeys, iguanas and caimans; enjoy local food and a chocolate tasting afterwards.",
+      "es": "Viaja entre paisajes rurales antes de abordar un bote para explorar durante unas dos horas el río Frío, cerca de Caño Negro. Busca aves acuáticas, monos, iguanas y caimanes; disfruta de comida local y una degustación de chocolate."
+    },
+    "duration": {
+      "en": "7 h 45 min",
+      "es": "7 h 45 min"
+    },
+    "location": "Río Frío, San Emilio, Los Chiles",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Traditional Costa Rican lunch",
+        "es": "Almuerzo típico costarricense"
+      },
+      {
+        "en": "Coffee, juice and fruit snack",
+        "es": "Merienda de café, jugo y fruta"
+      },
+      {
+        "en": "Chocolate tasting",
+        "es": "Degustación de chocolate"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/cano-negro/hero.webp",
+        "alt": {
+          "en": "Caño Negro Wildlife Boat Trip",
+          "es": "Safari en bote por Caño Negro"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/cano-negro/gallery-01.webp",
+        "alt": {
+          "en": "Caño Negro Wildlife Boat Trip — photograph 1",
+          "es": "Safari en bote por Caño Negro — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/cano-negro/gallery-02.webp",
+        "alt": {
+          "en": "Caño Negro Wildlife Boat Trip — photograph 2",
+          "es": "Safari en bote por Caño Negro — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/cano-negro/gallery-03.webp",
+        "alt": {
+          "en": "Caño Negro Wildlife Boat Trip — photograph 3",
+          "es": "Safari en bote por Caño Negro — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/cano-negro/gallery-04.webp",
+        "alt": {
+          "en": "Caño Negro Wildlife Boat Trip — photograph 4",
+          "es": "Safari en bote por Caño Negro — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/cano-negro/gallery-05.webp",
+        "alt": {
+          "en": "Caño Negro Wildlife Boat Trip — photograph 5",
+          "es": "Safari en bote por Caño Negro — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:15 am–3:00 pm",
+        "es": "7:15 a. m.–3:00 p. m."
+      },
+      "minimumAge": null,
+      "whatToBring": {
+        "en": "Reusable water bottle, closed hiking shoes, comfortable clothing, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, calzado cerrado de senderismo, ropa cómoda, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise"
+      ],
+      "minimumParticipants": 2,
+      "notice": {
+        "en": "A self-drive option may be available only when the tour with transport is operating.",
+        "es": "La opción sin transporte puede estar disponible únicamente cuando opera el tour con transporte."
+      }
+    }
+  },
+  {
+    "id": "arenal-volcano-trails",
+    "slug": "arenal-volcano-trails",
+    "published": true,
+    "featured": true,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Arenal Volcano Trails · El Silencio",
+      "es": "Senderos del volcán Arenal · El Silencio"
+    },
+    "summary": {
+      "en": "Walk through forest and across historic lava fields.",
+      "es": "Camina entre bosque y antiguas coladas de lava."
+    },
+    "description": {
+      "en": "Follow a roughly 4 km trail through the private El Silencio reserve, then cross historic lava fields while learning about Arenal’s geology and the 1968 eruption. Enjoy views of the volcano, lagoon and lake when conditions allow.",
+      "es": "Recorre aproximadamente 4 km por la reserva privada El Silencio y atraviesa antiguas coladas de lava mientras aprendes sobre la geología del Arenal y la erupción de 1968. Disfruta vistas del volcán, la laguna y el lago cuando las condiciones lo permitan."
+    },
+    "duration": {
+      "en": "About 3.5–4 hours",
+      "es": "Aprox. 3,5–4 horas"
+    },
+    "location": "Mirador El Silencio, Arenal",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Tropical fruits",
+        "es": "Frutas tropicales"
+      },
+      {
+        "en": "Entrance tickets",
+        "es": "Entradas"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/hero.webp",
+        "alt": {
+          "en": "Arenal Volcano Trails · El Silencio",
+          "es": "Senderos del volcán Arenal · El Silencio"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/gallery-01.webp",
+        "alt": {
+          "en": "Arenal Volcano Trails · El Silencio — photograph 1",
+          "es": "Senderos del volcán Arenal · El Silencio — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/gallery-02.webp",
+        "alt": {
+          "en": "Arenal Volcano Trails · El Silencio — photograph 2",
+          "es": "Senderos del volcán Arenal · El Silencio — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/gallery-03.webp",
+        "alt": {
+          "en": "Arenal Volcano Trails · El Silencio — photograph 3",
+          "es": "Senderos del volcán Arenal · El Silencio — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/gallery-04.webp",
+        "alt": {
+          "en": "Arenal Volcano Trails · El Silencio — photograph 4",
+          "es": "Senderos del volcán Arenal · El Silencio — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/gallery-05.webp",
+        "alt": {
+          "en": "Arenal Volcano Trails · El Silencio — photograph 5",
+          "es": "Senderos del volcán Arenal · El Silencio — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50–11:30 am / 2:30–6:00 pm",
+        "es": "7:50–11:30 a. m. / 2:30–6:00 p. m."
+      },
+      "minimumAge": null,
+      "whatToBring": {
+        "en": "Reusable water bottle, closed hiking shoes, comfortable clothing, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, calzado cerrado de senderismo, ropa cómoda, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise",
+        "EcoTermales"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "hanging-bridges",
+    "slug": "hanging-bridges",
+    "published": true,
+    "featured": true,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Rainforest Hanging Bridges",
+      "es": "Puentes colgantes del bosque lluvioso"
+    },
+    "summary": {
+      "en": "Experience the rainforest from the canopy.",
+      "es": "Descubre el bosque lluvioso desde las alturas."
+    },
+    "description": {
+      "en": "Explore approximately 3.5 km of forest trails at Místico Park, crossing six hanging bridges and ten fixed metal bridges. With a naturalist guide, discover the forest from different heights and watch for wildlife.",
+      "es": "Explora aproximadamente 3,5 km de senderos en Místico Park, cruzando seis puentes colgantes y diez puentes metálicos fijos. Con un guía naturalista, descubre el bosque desde diferentes alturas y busca vida silvestre."
+    },
+    "duration": {
+      "en": "About 4–4.5 hours",
+      "es": "Aprox. 4–4,5 horas"
+    },
+    "location": "Místico Park, Arenal",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Tropical fruits",
+        "es": "Frutas tropicales"
+      },
+      {
+        "en": "Entrance tickets",
+        "es": "Entradas"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/hero.webp",
+        "alt": {
+          "en": "Rainforest Hanging Bridges",
+          "es": "Puentes colgantes del bosque lluvioso"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-01.webp",
+        "alt": {
+          "en": "Rainforest Hanging Bridges — photograph 1",
+          "es": "Puentes colgantes del bosque lluvioso — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-02.webp",
+        "alt": {
+          "en": "Rainforest Hanging Bridges — photograph 2",
+          "es": "Puentes colgantes del bosque lluvioso — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-03.webp",
+        "alt": {
+          "en": "Rainforest Hanging Bridges — photograph 3",
+          "es": "Puentes colgantes del bosque lluvioso — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-04.webp",
+        "alt": {
+          "en": "Rainforest Hanging Bridges — photograph 4",
+          "es": "Puentes colgantes del bosque lluvioso — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-05.webp",
+        "alt": {
+          "en": "Rainforest Hanging Bridges — photograph 5",
+          "es": "Puentes colgantes del bosque lluvioso — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50 am–12:30 pm / 2:30–6:30 pm",
+        "es": "7:50 a. m.–12:30 p. m. / 2:30–6:30 p. m."
+      },
+      "minimumAge": null,
+      "whatToBring": {
+        "en": "Reusable water bottle, closed hiking shoes, comfortable clothing, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, calzado cerrado de senderismo, ropa cómoda, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise",
+        "EcoTermales"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "rio-celeste",
+    "slug": "rio-celeste",
+    "published": true,
+    "featured": false,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Río Celeste Hiking",
+      "es": "Caminata a Río Celeste"
+    },
+    "summary": {
+      "en": "Discover the remarkable blue waters of Tenorio.",
+      "es": "Descubre las extraordinarias aguas azules del Tenorio."
+    },
+    "description": {
+      "en": "Walk approximately 6 km in Tenorio Volcano National Park, visiting the waterfall, the confluence where the river changes color and geothermal features along the trail. Finish with lunch at a local restaurant.",
+      "es": "Camina aproximadamente 6 km en el Parque Nacional Volcán Tenorio, visitando la catarata, la confluencia donde cambia el color del río y manifestaciones geotérmicas. Termina con un almuerzo en un restaurante local."
+    },
+    "duration": {
+      "en": "7 h 40 min",
+      "es": "7 h 40 min"
+    },
+    "location": "Parque Nacional Volcán Tenorio",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Entrance tickets",
+        "es": "Entradas"
+      },
+      {
+        "en": "Traditional Costa Rican lunch",
+        "es": "Almuerzo típico costarricense"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/rio-celeste/hero.webp",
+        "alt": {
+          "en": "Río Celeste Hiking",
+          "es": "Caminata a Río Celeste"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/rio-celeste/gallery-01.webp",
+        "alt": {
+          "en": "Río Celeste Hiking — photograph 1",
+          "es": "Caminata a Río Celeste — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/rio-celeste/gallery-02.webp",
+        "alt": {
+          "en": "Río Celeste Hiking — photograph 2",
+          "es": "Caminata a Río Celeste — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/rio-celeste/gallery-03.webp",
+        "alt": {
+          "en": "Río Celeste Hiking — photograph 3",
+          "es": "Caminata a Río Celeste — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/rio-celeste/gallery-04.webp",
+        "alt": {
+          "en": "Río Celeste Hiking — photograph 4",
+          "es": "Caminata a Río Celeste — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/rio-celeste/gallery-05.webp",
+        "alt": {
+          "en": "Río Celeste Hiking — photograph 5",
+          "es": "Caminata a Río Celeste — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50 am–3:30 pm",
+        "es": "7:50 a. m.–3:30 p. m."
+      },
+      "minimumAge": {
+        "en": "5 years",
+        "es": "5 años"
+      },
+      "whatToBring": {
+        "en": "Reusable water bottle, closed hiking shoes, comfortable clothing, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, calzado cerrado de senderismo, ropa cómoda, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise"
+      ],
+      "minimumParticipants": 2,
+      "notice": {
+        "en": "Passport details are required for this tour; confirm the secure submission method with your concierge.",
+        "es": "Se requieren datos de pasaporte para este tour; consulta con concierge el medio seguro de envío."
+      }
+    }
+  },
+  {
+    "id": "jungle-trekking",
+    "slug": "jungle-trekking",
+    "published": true,
+    "featured": false,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Jungle Trekking & Culture",
+      "es": "Senderismo y cultura en el bosque"
+    },
+    "summary": {
+      "en": "A guided forest outing with a traditional wood-fired meal.",
+      "es": "Una salida guiada por el bosque con almuerzo típico a la leña."
+    },
+    "description": {
+      "en": "Explore Bosque Tío Víctor with a bilingual naturalist guide and enjoy tropical fruits and a traditional wood-fired lunch. Ask our concierge about the route and physical requirements before planning your visit.",
+      "es": "Explora Bosque Tío Víctor con un guía naturalista bilingüe y disfruta frutas tropicales y un almuerzo típico a la leña. Consulta con concierge el recorrido y los requisitos físicos antes de planificar tu visita."
+    },
+    "duration": {
+      "en": "5 h 40 min",
+      "es": "5 h 40 min"
+    },
+    "location": "Bosque Tío Víctor",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Tropical fruits",
+        "es": "Frutas tropicales"
+      },
+      {
+        "en": "Wood-fired traditional lunch and towels",
+        "es": "Almuerzo típico a la leña y toallas"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/jungle-trekking/hero.webp",
+        "alt": {
+          "en": "Jungle Trekking & Culture",
+          "es": "Senderismo y cultura en el bosque"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/jungle-trekking/gallery-01.webp",
+        "alt": {
+          "en": "Jungle Trekking & Culture — photograph 1",
+          "es": "Senderismo y cultura en el bosque — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/jungle-trekking/gallery-02.webp",
+        "alt": {
+          "en": "Jungle Trekking & Culture — photograph 2",
+          "es": "Senderismo y cultura en el bosque — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/jungle-trekking/gallery-03.webp",
+        "alt": {
+          "en": "Jungle Trekking & Culture — photograph 3",
+          "es": "Senderismo y cultura en el bosque — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/jungle-trekking/gallery-04.webp",
+        "alt": {
+          "en": "Jungle Trekking & Culture — photograph 4",
+          "es": "Senderismo y cultura en el bosque — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/jungle-trekking/gallery-05.webp",
+        "alt": {
+          "en": "Jungle Trekking & Culture — photograph 5",
+          "es": "Senderismo y cultura en el bosque — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50 am–1:30 pm",
+        "es": "7:50 a. m.–1:30 p. m."
+      },
+      "minimumAge": {
+        "en": "8 years",
+        "es": "8 años"
+      },
+      "whatToBring": {
+        "en": "Reusable water bottle, closed hiking shoes, comfortable clothing, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, calzado cerrado de senderismo, ropa cómoda, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [],
+      "minimumParticipants": 4,
+      "notice": {
+        "en": "The regular tour requires four participants; private departures are subject to confirmation.",
+        "es": "El tour regular requiere cuatro participantes; las salidas privadas están sujetas a confirmación."
+      }
+    }
+  },
+  {
+    "id": "sloth-tour",
+    "slug": "sloth-tour",
+    "published": true,
+    "featured": false,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Sloth Observation",
+      "es": "Observación de perezosos"
+    },
+    "summary": {
+      "en": "A slow-paced walk in search of Costa Rica’s beloved sloths.",
+      "es": "Una caminata pausada en busca de los perezosos de Costa Rica."
+    },
+    "description": {
+      "en": "Explore approximately 800 meters of natural trails with a guide, looking for sloths in the trees and appreciating the surrounding flora and fauna. A local snack rounds out the outing.",
+      "es": "Explora aproximadamente 800 metros de senderos naturales con un guía, buscando perezosos entre los árboles y apreciando la flora y fauna del entorno. Una merienda local completa la salida."
+    },
+    "duration": {
+      "en": "About 1 h 40 min–2 hours",
+      "es": "Aprox. 1 h 40 min–2 horas"
+    },
+    "location": "La Fortuna",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Traditional snack",
+        "es": "Merienda típica"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/sloth-tour/hero.webp",
+        "alt": {
+          "en": "Sloth Observation",
+          "es": "Observación de perezosos"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/sloth-tour/gallery-01.webp",
+        "alt": {
+          "en": "Sloth Observation — photograph 1",
+          "es": "Observación de perezosos — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/sloth-tour/gallery-02.webp",
+        "alt": {
+          "en": "Sloth Observation — photograph 2",
+          "es": "Observación de perezosos — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/sloth-tour/gallery-03.webp",
+        "alt": {
+          "en": "Sloth Observation — photograph 3",
+          "es": "Observación de perezosos — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/sloth-tour/gallery-04.webp",
+        "alt": {
+          "en": "Sloth Observation — photograph 4",
+          "es": "Observación de perezosos — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/sloth-tour/gallery-05.webp",
+        "alt": {
+          "en": "Sloth Observation — photograph 5",
+          "es": "Observación de perezosos — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "3:40–5:20 pm; morning departure in 2027: 7:50–9:45 am",
+        "es": "3:40–5:20 p. m.; salida matutina en 2027: 7:50–9:45 a. m."
+      },
+      "minimumAge": null,
+      "whatToBring": {
+        "en": "Reusable water bottle, closed hiking shoes, comfortable clothing, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, calzado cerrado de senderismo, ropa cómoda, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "nocturnal-wildlife-tour",
+    "slug": "nocturnal-wildlife-tour",
+    "published": true,
+    "featured": false,
+    "category": "adventure-nature",
+    "title": {
+      "en": "Rainforest Night Walk",
+      "es": "Caminata nocturna por el bosque"
+    },
+    "summary": {
+      "en": "Discover the forest as night falls.",
+      "es": "Descubre el bosque al caer la noche."
+    },
+    "description": {
+      "en": "Follow approximately 800 meters of natural trails with a flashlight and a guide, looking for frogs, insects, reptiles and other nocturnal wildlife while learning about their adaptations.",
+      "es": "Recorre aproximadamente 800 metros de senderos naturales con linterna y guía, en busca de ranas, insectos, reptiles y otros animales nocturnos mientras aprendes sobre sus adaptaciones."
+    },
+    "duration": {
+      "en": "About 2 hours",
+      "es": "Aprox. 2 horas"
+    },
+    "location": "La Fortuna",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Flashlight and beverage",
+        "es": "Linterna y bebida"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/nocturnal-wildlife-tour/hero.webp",
+        "alt": {
+          "en": "Rainforest Night Walk",
+          "es": "Caminata nocturna por el bosque"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/gallery-01.webp",
+        "alt": {
+          "en": "Rainforest Night Walk — photograph 1",
+          "es": "Caminata nocturna por el bosque — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/gallery-02.webp",
+        "alt": {
+          "en": "Rainforest Night Walk — photograph 2",
+          "es": "Caminata nocturna por el bosque — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/gallery-03.webp",
+        "alt": {
+          "en": "Rainforest Night Walk — photograph 3",
+          "es": "Caminata nocturna por el bosque — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/nocturnal-wildlife-tour/gallery-04.webp",
+        "alt": {
+          "en": "Rainforest Night Walk — photograph 4",
+          "es": "Caminata nocturna por el bosque — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/nocturnal-wildlife-tour/gallery-05.webp",
+        "alt": {
+          "en": "Rainforest Night Walk — photograph 5",
+          "es": "Caminata nocturna por el bosque — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "Evening; exact departure to be confirmed",
+        "es": "Por la noche; salida exacta por confirmar"
+      },
+      "minimumAge": {
+        "en": "5 years",
+        "es": "5 años"
+      },
+      "whatToBring": {
+        "en": "Reusable water bottle, long trousers, closed shoes and insect repellent.",
+        "es": "Botella reutilizable, pantalón largo, zapatos cerrados y repelente."
+      },
+      "privateAvailable": true,
+      "hotSprings": [],
+      "minimumParticipants": 2,
+      "notice": {
+        "en": "Confirm the applicable conditions for children aged five.",
+        "es": "Confirma las condiciones aplicables a niños de cinco años."
+      }
+    }
+  },
+  {
+    "id": "mini-combo-01",
+    "slug": "mini-combo-01",
+    "published": true,
+    "featured": true,
+    "category": "curated-combinations",
+    "title": {
+      "en": "Arenal Volcano & Waterfall",
+      "es": "Volcán Arenal y catarata"
+    },
+    "summary": {
+      "en": "Explore volcanic trails and the iconic La Fortuna Waterfall.",
+      "es": "Explora senderos volcánicos y la emblemática catarata La Fortuna."
+    },
+    "description": {
+      "en": "Combine a guided volcano hike with a visit to La Fortuna Waterfall and a traditional lunch.",
+      "es": "Combina una caminata guiada al volcán con una visita a la catarata La Fortuna y un almuerzo típico."
+    },
+    "duration": {
+      "en": "6 h 40 min",
+      "es": "6 h 40 min"
+    },
+    "location": "La Fortuna, Arenal",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Entrance tickets",
+        "es": "Entradas"
+      },
+      {
+        "en": "Tropical fruits",
+        "es": "Frutas tropicales"
+      },
+      {
+        "en": "Traditional Costa Rican lunch",
+        "es": "Almuerzo típico costarricense"
+      },
+      {
+        "en": "Towels",
+        "es": "Toallas"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/hero.webp",
+        "alt": {
+          "en": "Arenal Volcano & Waterfall",
+          "es": "Volcán Arenal y catarata"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/gallery-01.webp",
+        "alt": {
+          "en": "Arenal Volcano & Waterfall — photograph 1",
+          "es": "Volcán Arenal y catarata — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/gallery-02.webp",
+        "alt": {
+          "en": "Arenal Volcano & Waterfall — photograph 2",
+          "es": "Volcán Arenal y catarata — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/gallery-03.webp",
+        "alt": {
+          "en": "Arenal Volcano & Waterfall — photograph 3",
+          "es": "Volcán Arenal y catarata — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/gallery-04.webp",
+        "alt": {
+          "en": "Arenal Volcano & Waterfall — photograph 4",
+          "es": "Volcán Arenal y catarata — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-volcano-trails/gallery-05.webp",
+        "alt": {
+          "en": "Arenal Volcano & Waterfall — photograph 5",
+          "es": "Volcán Arenal y catarata — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50 am–2:30 pm",
+        "es": "7:50 a. m.–2:30 p. m."
+      },
+      "minimumAge": null,
+      "whatToBring": {
+        "en": "Reusable water bottle, closed shoes, swimwear or a change of clothes, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, zapatos cerrados, traje de baño o ropa de cambio, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "mini-combo-02",
+    "slug": "mini-combo-02",
+    "published": true,
+    "featured": false,
+    "category": "curated-combinations",
+    "title": {
+      "en": "Hanging Bridges & Waterfall",
+      "es": "Puentes colgantes y catarata"
+    },
+    "summary": {
+      "en": "A day among the canopy and the waterfall.",
+      "es": "Un día entre las copas de los árboles y la catarata."
+    },
+    "description": {
+      "en": "Walk through the rainforest on hanging bridges, visit La Fortuna Waterfall and enjoy a local lunch.",
+      "es": "Recorre el bosque por puentes colgantes, visita la catarata La Fortuna y disfruta un almuerzo local."
+    },
+    "duration": {
+      "en": "7 h 10 min",
+      "es": "7 h 10 min"
+    },
+    "location": "La Fortuna, Arenal",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Entrance tickets",
+        "es": "Entradas"
+      },
+      {
+        "en": "Tropical fruits",
+        "es": "Frutas tropicales"
+      },
+      {
+        "en": "Traditional Costa Rican lunch",
+        "es": "Almuerzo típico costarricense"
+      },
+      {
+        "en": "Towels",
+        "es": "Toallas"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-02/hero.webp",
+        "alt": {
+          "en": "Hanging Bridges & Waterfall",
+          "es": "Puentes colgantes y catarata"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-01.webp",
+        "alt": {
+          "en": "Hanging Bridges & Waterfall — photograph 1",
+          "es": "Puentes colgantes y catarata — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/gallery-02.webp",
+        "alt": {
+          "en": "Hanging Bridges & Waterfall — photograph 2",
+          "es": "Puentes colgantes y catarata — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-03.webp",
+        "alt": {
+          "en": "Hanging Bridges & Waterfall — photograph 3",
+          "es": "Puentes colgantes y catarata — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/gallery-04.webp",
+        "alt": {
+          "en": "Hanging Bridges & Waterfall — photograph 4",
+          "es": "Puentes colgantes y catarata — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-05.webp",
+        "alt": {
+          "en": "Hanging Bridges & Waterfall — photograph 5",
+          "es": "Puentes colgantes y catarata — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50 am–3:00 pm",
+        "es": "7:50 a. m.–3:00 p. m."
+      },
+      "minimumAge": null,
+      "whatToBring": {
+        "en": "Reusable water bottle, closed shoes, swimwear or a change of clothes, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, zapatos cerrados, traje de baño o ropa de cambio, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "mini-combo-03",
+    "slug": "mini-combo-03",
+    "published": true,
+    "featured": false,
+    "category": "curated-combinations",
+    "title": {
+      "en": "River Safari & Waterfall",
+      "es": "Safari en río y catarata"
+    },
+    "summary": {
+      "en": "Pair a tranquil river safari with a waterfall visit.",
+      "es": "Combina un safari tranquilo por el río con una visita a la catarata."
+    },
+    "description": {
+      "en": "Float along the river in search of wildlife, visit La Fortuna Waterfall and share a traditional Costa Rican lunch.",
+      "es": "Navega por el río en busca de fauna, visita la catarata La Fortuna y comparte un almuerzo típico costarricense."
+    },
+    "duration": {
+      "en": "7 h 30 min",
+      "es": "7 h 30 min"
+    },
+    "location": "La Fortuna, Arenal",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Entrance tickets",
+        "es": "Entradas"
+      },
+      {
+        "en": "Tropical fruits",
+        "es": "Frutas tropicales"
+      },
+      {
+        "en": "Traditional Costa Rican lunch",
+        "es": "Almuerzo típico costarricense"
+      },
+      {
+        "en": "Towels",
+        "es": "Toallas"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-03/hero.webp",
+        "alt": {
+          "en": "River Safari & Waterfall",
+          "es": "Safari en río y catarata"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/gallery-01.webp",
+        "alt": {
+          "en": "River Safari & Waterfall — photograph 1",
+          "es": "Safari en río y catarata — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/gallery-02.webp",
+        "alt": {
+          "en": "River Safari & Waterfall — photograph 2",
+          "es": "Safari en río y catarata — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/gallery-03.webp",
+        "alt": {
+          "en": "River Safari & Waterfall — photograph 3",
+          "es": "Safari en río y catarata — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/gallery-04.webp",
+        "alt": {
+          "en": "River Safari & Waterfall — photograph 4",
+          "es": "Safari en río y catarata — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/safari-float-raft/gallery-05.webp",
+        "alt": {
+          "en": "River Safari & Waterfall — photograph 5",
+          "es": "Safari en río y catarata — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:30 am–3:00 pm",
+        "es": "7:30 a. m.–3:00 p. m."
+      },
+      "minimumAge": {
+        "en": "3 years",
+        "es": "3 años"
+      },
+      "whatToBring": {
+        "en": "Reusable water bottle, closed shoes, swimwear or a change of clothes, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, zapatos cerrados, traje de baño o ropa de cambio, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "arenal-full-day",
+    "slug": "arenal-full-day",
+    "published": true,
+    "featured": true,
+    "category": "curated-combinations",
+    "title": {
+      "en": "The Complete Arenal Experience",
+      "es": "La experiencia completa del Arenal"
+    },
+    "summary": {
+      "en": "A full day of volcano trails, waterfalls and rainforest canopy.",
+      "es": "Un día completo entre senderos volcánicos, cataratas y el dosel del bosque."
+    },
+    "description": {
+      "en": "Begin on the El Silencio volcano trail, visit the 70-meter La Fortuna Waterfall, enjoy a traditional lunch and explore the hanging bridges. Thermal springs can be added to extend the day.",
+      "es": "Comienza en el sendero volcánico El Silencio, visita la catarata La Fortuna de 70 metros, disfruta un almuerzo típico y explora los puentes colgantes. Puedes añadir aguas termales para extender el día."
+    },
+    "duration": {
+      "en": "10 h 40 min",
+      "es": "10 h 40 min"
+    },
+    "location": "La Fortuna, Arenal",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Entrance tickets",
+        "es": "Entradas"
+      },
+      {
+        "en": "Tropical fruits",
+        "es": "Frutas tropicales"
+      },
+      {
+        "en": "Traditional Costa Rican lunch",
+        "es": "Almuerzo típico costarricense"
+      },
+      {
+        "en": "Towels",
+        "es": "Toallas"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-full-day/hero.webp",
+        "alt": {
+          "en": "The Complete Arenal Experience",
+          "es": "La experiencia completa del Arenal"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-04.webp",
+        "alt": {
+          "en": "The Complete Arenal Experience — photograph 1",
+          "es": "La experiencia completa del Arenal — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/gallery-02.webp",
+        "alt": {
+          "en": "The Complete Arenal Experience — photograph 2",
+          "es": "La experiencia completa del Arenal — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/hanging-bridges/gallery-03.webp",
+        "alt": {
+          "en": "The Complete Arenal Experience — photograph 3",
+          "es": "La experiencia completa del Arenal — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/mini-combo-01/gallery-04.webp",
+        "alt": {
+          "en": "The Complete Arenal Experience — photograph 4",
+          "es": "La experiencia completa del Arenal — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/arenal-full-day/gallery-05.webp",
+        "alt": {
+          "en": "The Complete Arenal Experience — photograph 5",
+          "es": "La experiencia completa del Arenal — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "7:50 am–6:30 pm; with hot springs until 9:00 pm",
+        "es": "7:50 a. m.–6:30 p. m.; con termales hasta las 9:00 p. m."
+      },
+      "minimumAge": null,
+      "whatToBring": {
+        "en": "Reusable water bottle, closed shoes, swimwear or a change of clothes, insect repellent, sun protection and rain jacket.",
+        "es": "Botella reutilizable, zapatos cerrados, traje de baño o ropa de cambio, repelente, protección solar y capa para lluvia."
+      },
+      "privateAvailable": true,
+      "hotSprings": [
+        "Baldi",
+        "Paradise",
+        "EcoTermales"
+      ],
+      "minimumParticipants": 2,
+      "notice": null
+    }
+  },
+  {
+    "id": "twilight",
+    "slug": "twilight",
+    "published": true,
+    "featured": true,
+    "category": "curated-combinations",
+    "title": {
+      "en": "Twilight Wildlife Experience",
+      "es": "Vida silvestre al atardecer"
+    },
+    "summary": {
+      "en": "Discover the transition from daylight to the nocturnal forest.",
+      "es": "Descubre la transición de la luz del día al bosque nocturno."
+    },
+    "description": {
+      "en": "Begin with a guided walk in search of sloths, pause for a local snack and continue after dark to look for frogs, insects and reptiles. Each activity can also be enjoyed separately.",
+      "es": "Comienza con una caminata guiada en busca de perezosos, disfruta una merienda local y continúa después del anochecer en busca de ranas, insectos y reptiles. Ambas actividades también pueden disfrutarse por separado."
+    },
+    "duration": {
+      "en": "4 hours",
+      "es": "4 horas"
+    },
+    "location": "La Fortuna",
+    "provider": {
+      "name": "Canoa Aventura",
+      "bookingMode": "inquiry"
+    },
+    "inclusions": [
+      {
+        "en": "Bilingual naturalist guide",
+        "es": "Guía naturalista bilingüe"
+      },
+      {
+        "en": "Transportation within the included pickup zone",
+        "es": "Transporte dentro de la zona de recogida incluida"
+      },
+      {
+        "en": "Water refill",
+        "es": "Recarga de agua"
+      },
+      {
+        "en": "Traditional snack, beverage and flashlight",
+        "es": "Merienda típica, bebida y linterna"
+      }
+    ],
+    "exclusions": [],
+    "price": null,
+    "availability": {
+      "en": "Schedules and pickup arrangements are subject to confirmation.",
+      "es": "Horarios y condiciones de recogida sujetos a confirmación."
+    },
+    "images": [
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/hero.webp",
+        "alt": {
+          "en": "Twilight Wildlife Experience",
+          "es": "Vida silvestre al atardecer"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/gallery-01.webp",
+        "alt": {
+          "en": "Twilight Wildlife Experience — photograph 1",
+          "es": "Vida silvestre al atardecer — fotografía 1"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/gallery-02.webp",
+        "alt": {
+          "en": "Twilight Wildlife Experience — photograph 2",
+          "es": "Vida silvestre al atardecer — fotografía 2"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/gallery-03.webp",
+        "alt": {
+          "en": "Twilight Wildlife Experience — photograph 3",
+          "es": "Vida silvestre al atardecer — fotografía 3"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/gallery-04.webp",
+        "alt": {
+          "en": "Twilight Wildlife Experience — photograph 4",
+          "es": "Vida silvestre al atardecer — fotografía 4"
+        }
+      },
+      {
+        "src": "/images/experiences/canoa-aventura/twilight/gallery-05.webp",
+        "alt": {
+          "en": "Twilight Wildlife Experience — photograph 5",
+          "es": "Vida silvestre al atardecer — fotografía 5"
+        }
+      }
+    ],
+    "videos": [],
+    "seo": null,
+    "tourDetails": {
+      "schedule": {
+        "en": "3:40–7:40 pm",
+        "es": "3:40–7:40 p. m."
+      },
+      "minimumAge": {
+        "en": "5 years",
+        "es": "5 años"
+      },
+      "whatToBring": {
+        "en": "Reusable water bottle, long trousers, closed shoes and insect repellent.",
+        "es": "Botella reutilizable, pantalón largo, zapatos cerrados y repelente."
+      },
+      "privateAvailable": true,
+      "hotSprings": [],
+      "minimumParticipants": 2,
+      "notice": {
+        "en": "Confirm the applicable conditions for children aged five.",
+        "es": "Confirma las condiciones aplicables a niños de cinco años."
+      }
+    }
+  }
+]

@@ -119,6 +119,7 @@ export const realEstateListingSchema = z.object({
 
 export const experienceCategories = [
   "adventure-nature",
+  "curated-combinations",
   "wellness",
   "private-dining",
   "transportation",
@@ -202,6 +203,15 @@ export const experienceSchema = z.object({
   ...baseEntry,
   category: z.enum(experienceCategories),
   operators: z.array(experienceOperatorSchema).optional(),
+  tourDetails: z.object({
+    schedule: localizedText,
+    minimumAge: optionalLocalized,
+    whatToBring: localizedText,
+    privateAvailable: z.boolean(),
+    hotSprings: z.array(z.string()).default([]),
+    minimumParticipants: z.number().int().positive(),
+    notice: optionalLocalized,
+  }).optional(),
   provider: z.object({
     name: z.string().min(1),
     bookingMode: z.enum(["request", "direct", "inquiry"]).optional(),

@@ -197,7 +197,7 @@ export function MobileMenu({ tone }: { tone: "dark" | "light" }) {
                         {tw("floatLabel")}
                       </a>
                     )}
-                    <Link href="/property-management#consultation" onClick={close} className={buttonClasses("light")}>
+                    <Link href="/property-management#consultation" onClick={close} className={buttonClasses("outline-light")}>
                       {t("listProperty")}
                     </Link>
                   </div>

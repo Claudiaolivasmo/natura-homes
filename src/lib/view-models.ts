@@ -83,6 +83,7 @@ export interface ExperienceCardData {
 }
 
 export function toExperienceCard(e: Experience, locale: string): ExperienceCardData {
+  const showPublicPrice = e.provider?.bookingMode !== "inquiry";
   return {
     slug: e.slug,
     title: localize(e.title, locale),
@@ -90,7 +91,7 @@ export function toExperienceCard(e: Experience, locale: string): ExperienceCardD
     category: e.category,
     duration: localize(e.duration, locale),
     image: e.images[0] ?? null,
-    pricing: e.pricing,
-    legacyPrice: e.price,
+    pricing: showPublicPrice ? e.pricing : undefined,
+    legacyPrice: showPublicPrice ? e.price : null,
   };
 }

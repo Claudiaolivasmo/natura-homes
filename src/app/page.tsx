@@ -1,18 +1,17 @@
-"use client";
+import type { Metadata } from "next";
+import LocaleLayout from "./[locale]/layout";
+import HomePage, { generateMetadata as generateHomeMetadata } from "./[locale]/page";
 
-import Link from "next/link";
-import { useEffect } from "react";
-import { withBasePath } from "@/config/paths";
+const englishParams = Promise.resolve({ locale: "en" });
+
+export async function generateMetadata(): Promise<Metadata> {
+  return generateHomeMetadata({ params: englishParams });
+}
 
 export default function Home() {
-  useEffect(() => {
-    window.location.replace(withBasePath("/en/"));
-  }, []);
-
   return (
-    <main>
-      <p>Redirecting to Natura Homes...</p>
-      <Link href="/en/">Continue to Natura Homes</Link>
-    </main>
+    <LocaleLayout params={englishParams}>
+      <HomePage params={englishParams} />
+    </LocaleLayout>
   );
 }

@@ -65,7 +65,7 @@ export function ExperiencePricing({ experience, onSelectionChange }: Props) {
     else onSelectionChange?.("");
   }, [selectionText, estimatedTotal, experience.title, locale, t, currency, onSelectionChange]);
 
-  if (!pricing || pricing.type === "on_request") return null;
+  if (!pricing || pricing.type === "on_request" || experience.provider?.bookingMode === "inquiry") return null;
 
   const quantityControl = (label: string, value: number, setter: (value: number) => void) => (
     <div className="flex items-center justify-between gap-4 border-b border-line py-4">

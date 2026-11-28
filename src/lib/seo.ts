@@ -8,10 +8,11 @@ export function absoluteUrl(path: string) {
   return `${siteConfig.url}${withBasePath(withLeadingSlash)}`;
 }
 
-/** Path without locale, e.g. "/vacation-rentals/volterra-house" or "/" */
+/** Localized URL path, e.g. "/vacation-rentals/volterra-house/" or "/es/". */
 export function localizedPath(locale: Locale, path: string) {
-  const clean = path === "/" ? "" : path;
-  return `/${locale}${clean}`;
+  const normalizedPath = path === "/" ? "/" : `${path.replace(/\/+$/, "")}/`;
+  const localePrefix = locale === routing.defaultLocale ? "" : `/${locale}`;
+  return `${localePrefix}${normalizedPath}`;
 }
 
 interface BuildMetadataArgs {

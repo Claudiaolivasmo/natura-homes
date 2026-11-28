@@ -27,9 +27,9 @@ export const siteConfig = {
 
 export const navItems = [
   { key: "home", href: "/" },
-  { key: "propertyManagement", href: "/property-management" },
-  { key: "vacationRentals", href: "/vacation-rentals" },
   { key: "concierge", href: "/concierge" },
+  { key: "vacationRentals", href: "/vacation-rentals" },
+  { key: "propertyManagement", href: "/property-management" },
   { key: "realEstate", href: "/real-estate" },
   { key: "aboutContact", href: "/about-contact" },
 ] as const;

@@ -3,7 +3,8 @@ import type { ImageAsset } from "@/schemas/content";
 /**
  * Editorial photography used across the brand pages.
  *
- * Drop files into /public/images/editorial/ and fill in each slot below.
+ * Drop editorial files into /public/images/editorial/ and homepage files into
+ * /public/images/home/, then fill in the matching slot below.
  * While a slot is `null`, the layout renders a toned placeholder of the same
  * proportions, so swapping in real photography never shifts the design.
  * Use `width`/`height` of the original file to keep aspect ratios exact.
@@ -25,7 +26,14 @@ export const editorial: Record<
   | "conciergeHero"
   | "realEstateHero"
   | "aboutHero"
-  | "aboutDetail",
+  | "aboutDetail"
+  | "homeHero"
+  | "homeDestination"
+  | "homeWildlife"
+  | "homeAdventure"
+  | "homeWellness"
+  | "homeCuratedCombinations"
+  | "homeConcierge",
   Slot
 > = {
   hero: null,
@@ -80,6 +88,13 @@ export const editorial: Record<
   },
   aboutHero: null,
   aboutDetail: null,
+  homeHero: null,
+  homeDestination: null,
+  homeWildlife: null,
+  homeAdventure: null,
+  homeWellness: null,
+  homeCuratedCombinations: null,
+  homeConcierge: null,
 };
 
 /* Example once photography is in place:

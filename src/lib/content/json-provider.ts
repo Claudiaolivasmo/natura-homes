@@ -1,4 +1,7 @@
 import "server-only";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import canoaData from "@/data/canoa-experiences.json";
 import type { z } from "zod";
 import {
   experienceSchema,
@@ -50,7 +53,9 @@ export const jsonProvider: ContentProvider = {
     return parseCollection("real-estate", realEstateListingSchema, realEstateData);
   },
   async listExperiences() {
-    return parseCollection("experiences", experienceSchema, experiencesData);
+    const canoaSlugs = new Set(canoaData.map((item) => item.slug));
+    const canoa = canoaData.map((item) => ({ ...item, images: item.images.filter((image, index) => index === 0 || existsSync(join(process.cwd(), "public", image.src.replace(/^\//, "")))) }));
+    return parseCollection("experiences", experienceSchema, [...experiencesData.filter((item) => !canoaSlugs.has(item.slug)), ...canoa]);
   },
   async listTestimonials() {
     return parseCollection("testimonials", testimonialSchema, testimonialsData);

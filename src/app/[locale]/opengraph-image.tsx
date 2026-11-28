@@ -14,7 +14,7 @@ export const contentType = "image/png";
 /** Default social card, used by any page that has no photograph of its own. */
 export default async function OpengraphImage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const line = locale === "es" ? "Administración de propiedades y experiencias en La Fortuna" : "Property Management & Guest Experience in La Fortuna";
+  const line = locale === "es" ? "Estadías boutique y experiencias en La Fortuna" : "Boutique stays & curated experiences in La Fortuna";
   return new ImageResponse(
     (
       <div

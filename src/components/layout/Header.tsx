@@ -78,7 +78,7 @@ export function Header() {
             <span className="hidden md:block">
               <Link
                 href="/property-management#consultation"
-                className={buttonClasses(headerLight ? "outline-light" : "solid", "min-h-11 px-5 text-[0.6875rem]")}
+                className={buttonClasses(headerLight ? "text-light" : "text", "text-[0.6875rem]")}
               >
                 {t("listProperty")}
               </Link>

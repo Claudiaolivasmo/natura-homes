@@ -1,38 +1,5 @@
 [
   {
-    "id": "volcano-expedition-national-park",
-    "slug": "volcano-expedition-national-park",
-    "published": true,
-    "featured": true,
-    "category": "adventure-nature",
-    "title": { "en": "Arenal Volcano Expedition", "es": "Expedición en el Volcán Arenal" },
-    "summary": {
-      "en": "Trails, viewpoints and guided outings around Arenal, planned around your group and pace.",
-      "es": "Senderos, miradores y salidas guiadas alrededor del Arenal, a la medida de su grupo y su ritmo."
-    },
-    "description": {
-      "en": "We help you choose the right way to experience Arenal for your group, then handle the arrangements with guides and operators we work with directly.",
-      "es": "Le ayudamos a elegir la mejor forma de conocer el Arenal según su grupo y nos encargamos de coordinar con guías y operadores de confianza."
-    },
-    "duration": null,
-    "location": "Arenal Volcano National Park area",
-    "inclusions": [],
-    "exclusions": [],
-    "price": null,
-    "availability": null,
-    "images": [
-      {
-        "src": "/images/experiences/volcano-expedition-national-park/volcano-view.webp",
-        "alt": {
-          "en": "View of Arenal Volcano in Costa Rica",
-          "es": "Vista del Volcán Arenal en Costa Rica"
-        }
-      }
-    ],
-    "videos": [],
-    "seo": null
-  },
-  {
     "id": "wellness",
     "slug": "wellness",
     "published": true,
@@ -176,7 +143,7 @@
     "availability": null,
     "images": [
       {
-        "src": "/images/experiences/private-transportation/van-2.webp",
+        "src": "/images/experiences/private-transportation/hero.webp",
         "alt": {
           "en": "Interior of a private transportation van in La Fortuna, Costa Rica",
           "es": "Interior de una van de transporte privado en La Fortuna, Costa Rica" 
@@ -247,56 +214,6 @@
         }
       }
     ],
-    "videos": [],
-    "seo": null
-  },
-  {
-    "id": "special-occasions",
-    "slug": "special-occasions",
-    "published": true,
-    "featured": true,
-    "category": "romantic",
-    "title": { "en": "Special Occasions", "es": "Ocasiones Especiales" },
-    "summary": {
-      "en": "Anniversaries, proposals and birthdays, prepared with care.",
-      "es": "Aniversarios, propuestas y cumpleaños, preparados con cuidado."
-    },
-    "description": {
-      "en": "Tell us what you are celebrating. We take care of the setting, details and timing so the moment feels effortless.",
-      "es": "Cuéntenos qué celebra. Nos encargamos del lugar, los detalles y los tiempos para que todo fluya con naturalidad."
-    },
-    "duration": null,
-    "location": null,
-    "inclusions": [],
-    "exclusions": [],
-    "price": null,
-    "availability": null,
-    "images": [],
-    "videos": [],
-    "seo": null
-  },
-  {
-    "id": "personalized-itinerary",
-    "slug": "personalized-itinerary",
-    "published": true,
-    "featured": false,
-    "category": "itineraries",
-    "title": { "en": "Personalized Itinerary", "es": "Itinerario Personalizado" },
-    "summary": {
-      "en": "A day-by-day plan for your stay, built around what you enjoy.",
-      "es": "Un plan día a día para su estadía, pensado en lo que usted disfruta."
-    },
-    "description": {
-      "en": "Before you arrive, we put together a plan that balances activity and rest, then book what you approve.",
-      "es": "Antes de su llegada preparamos un plan que equilibra actividad y descanso, y reservamos lo que usted apruebe."
-    },
-    "duration": null,
-    "location": null,
-    "inclusions": [],
-    "exclusions": [],
-    "price": null,
-    "availability": null,
-    "images": [],
     "videos": [],
     "seo": null
   },

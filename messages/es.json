@@ -1,8 +1,8 @@
 {
   "meta": {
-    "defaultTitle": "Natura Homes | Administración de propiedades y alquileres vacacionales en La Fortuna",
-    "defaultDescription": "Administración de propiedades, alquileres vacacionales seleccionados y conserjería privada en La Fortuna, Costa Rica.",
-    "homeTitle": "Natura Homes | Administración de propiedades y experiencias en La Fortuna",
+    "defaultTitle": "Natura Homes | Estadías boutique y experiencias seleccionadas en La Fortuna",
+    "defaultDescription": "Descubra La Fortuna con alojamientos vacacionales boutique, experiencias de naturaleza y aventura seleccionadas y atención personalizada de conserjería con Natura Homes, Costa Rica.",
+    "homeTitle": "Natura Homes | Estadías boutique y experiencias seleccionadas en La Fortuna",
     "pmTitle": "Administración de alquileres vacacionales en La Fortuna",
     "pmDescription": "Administración integral de alquileres vacacionales en La Fortuna: anuncios, tarifas, atención a huéspedes, limpieza, mantenimiento y reportes claros para propietarios.",
     "rentalsTitle": "Alquileres vacacionales en La Fortuna",
@@ -19,12 +19,12 @@
   },
   "nav": {
     "home": "Inicio",
-    "propertyManagement": "Administración",
+    "propertyManagement": "Administración de propiedades",
     "vacationRentals": "Alquileres",
-    "concierge": "Conserjería",
+    "concierge": "Experiencias",
     "realEstate": "Bienes Raíces",
     "aboutContact": "Nosotros y Contacto",
-    "listProperty": "Registre su propiedad",
+    "listProperty": "Para propietarios",
     "homeAria": "Natura Homes, inicio",
     "primary": "Principal",
     "language": "Idioma",
@@ -44,7 +44,7 @@
     "conciergeMessage": "Hola Natura Homes, me gustaría recibir ayuda para planear experiencias de conserjería durante mi estadía."
   },
   "footer": {
-    "tagline": "Administración de propiedades, alquileres vacacionales y conserjería privada en La Fortuna, Costa Rica.",
+    "tagline": "Estadías seleccionadas con cuidado, experiencias locales y conserjería personalizada en La Fortuna, Costa Rica.",
     "serviceArea": "La Fortuna y alrededores, Alajuela, Costa Rica",
     "navLabel": "Pie de página",
     "explore": "Explorar",
@@ -60,110 +60,57 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Natura Homes · La Fortuna, Costa Rica",
-      "title": "Administración de propiedades y experiencias <em>en La Fortuna</em>",
-      "subtitle": "Casas bien administradas, estadías excepcionales y experiencias personalizadas en el corazón de Costa Rica.",
-      "primaryCta": "Ver nuestras casas",
-      "secondaryCta": "Trabaje con nosotros",
+      "eyebrow": "LA FORTUNA · COSTA RICA",
+      "title": "Descubra La Fortuna <em>a su manera.</em>",
+      "subtitle": "Estadías excepcionales, experiencias elegidas con cuidado y una conexión más cercana con Costa Rica.",
+      "primaryCta": "Explore las experiencias",
+      "secondaryCta": "Descubra nuestros alojamientos",
       "location": "Región del Volcán Arenal, Alajuela",
-      "scroll": "Descubrir"
+      "scroll": "Descubra La Fortuna"
     },
-    "intro": {
-      "eyebrow": "Natura Homes",
-      "title": "Una forma más cuidadosa de entender la hospitalidad",
-      "p1": "Somos una empresa de La Fortuna que cuida casas y a quienes se hospedan en ellas. Los propietarios reciben atención profesional y comunicación clara. Los huéspedes encuentran una casa bien preparada y a alguien local a quien llamar.",
-      "p2": "Administramos cada propiedad como si fuera nuestra, con la misma atención al calendario de reservas que a un juego de sábanas limpias.",
-      "cta": "Sobre nosotros"
+    "destination": {
+      "eyebrow": "El destino",
+      "title": "Más allá de lo esperado.",
+      "p1": "Aquí, la mañana comienza bajo un dosel vivo. Las laderas volcánicas del Arenal, los senderos de bosque y el agua que corre invitan tanto a observar con calma como a explorar un poco más.",
+      "p2": "Encuentre su propio ritmo en La Fortuna, con conocimiento local cerca y la naturaleza siempre presente.",
+      "cta": "Conozca Natura Homes"
     },
-    "expertise": {
-      "eyebrow": "Lo que hacemos",
-      "title": "Tres formas de trabajar con usted",
-      "management": {
-        "title": "Administración de propiedades",
-        "text": "Cuidado profesional, gestión estratégica y atención personalizada al propietario."
-      },
-      "rentals": {
-        "title": "Alquileres vacacionales",
-        "text": "Una selección de propiedades en La Fortuna y destinos cercanos."
-      },
-      "concierge": {
-        "title": "Conserjería y experiencias",
-        "text": "Servicios personalizados y experiencias escogidas con cuidado en todo Costa Rica."
-      }
+    "categories": {
+      "eyebrow": "Explore a su ritmo",
+      "title": "Descubra el Arenal a su manera.",
+      "lede": "Desde un recorrido por el río hasta una tarde tranquila, encuentre experiencias que acompañen su forma de explorar.",
+      "cta": "Explore todas las experiencias"
     },
     "featured": {
-      "eyebrow": "Casas destacadas",
-      "title": "Casas que cuidamos",
-      "lede": "Cada una preparada, revisada y respaldada por nuestro equipo local durante su estadía.",
-      "cta": "Ver todas las casas"
+      "eyebrow": "El Arenal de cerca",
+      "title": "Experiencias seleccionadas con cuidado.",
+      "lede": "Camine bajo el dosel del bosque, siga el curso del río o contemple los distintos paisajes del volcán junto a guías locales de confianza.",
+      "cta": "Explore naturaleza y aventura"
     },
-    "management": {
-      "eyebrow": "Para propietarios",
-      "title": "Su propiedad. Nuestra experiencia.",
-      "lede": "Nos encargamos del trabajo diario de un alquiler vacacional para que su casa rinda bien y se mantenga en excelente estado.",
-      "b1": {
-        "title": "Anuncios a la altura de la casa",
-        "text": "Descripciones claras, buena fotografía y gestión activa en las principales plataformas de reserva."
-      },
-      "b2": {
-        "title": "Tarifas según la demanda",
-        "text": "Precios revisados según temporada, eventos y demanda local, no fijados una vez y olvidados."
-      },
-      "b3": {
-        "title": "Cuidado entre cada estadía",
-        "text": "Limpieza, inspecciones y mantenimiento coordinados por personas que viven aquí."
-      },
-      "b4": {
-        "title": "Reportes fáciles de leer",
-        "text": "Información periódica y clara sobre reservas, ingresos y gastos."
-      },
-      "cta": "Conocer la administración"
+    "combinations": {
+      "eyebrow": "Un día bien aprovechado",
+      "title": "Un día. Infinitos descubrimientos.",
+      "lede": "Recorridos que combinan con cuidado los paisajes, la fauna y la cultura local del Arenal para aprovechar al máximo su tiempo en La Fortuna.",
+      "cta": "Explore todas las combinaciones"
+    },
+    "stays": {
+      "eyebrow": "Un lugar al que volver",
+      "title": "Lugares para sentirse en casa.",
+      "lede": "Una colección cuidada de alojamientos vacacionales donde descansar entre días de descubrimiento en La Fortuna.",
+      "cta": "Descubra nuestras propiedades"
     },
     "concierge": {
-      "eyebrow": "Conserjería y experiencias",
-      "title": "Más allá de la estadía",
-      "lede": "Del volcán a una cena tranquila en casa, coordinamos los detalles para que sus días fluyan.",
-      "cta": "Todas las experiencias",
-      "listLabel": "Experiencias destacadas"
+      "eyebrow": "Atención local, pensada para usted",
+      "title": "Haga suyo cada momento.",
+      "lede": "Cuéntenos qué le trae por aquí. Nuestro equipo local puede ayudarle a elegir actividades y coordinar experiencias con colaboradores de confianza, a su propio ritmo.",
+      "primaryCta": "Planifique su experiencia",
+      "secondaryCta": "Contacte a nuestro equipo"
     },
-    "philosophy": {
-      "eyebrow": "Nuestra filosofía",
-      "title": "Cómo trabajamos",
-      "lede": "Principios sencillos que aplicamos a cada casa y a cada huésped.",
-      "personal": {
-        "title": "Servicio personalizado",
-        "text": "Propietarios y huéspedes tratan con personas que conocen sus nombres y sus planes."
-      },
-      "local": {
-        "title": "Conocimiento local",
-        "text": "Vivimos y trabajamos en La Fortuna. Conocemos la zona, sus temporadas y su gente."
-      },
-      "professional": {
-        "title": "Hospitalidad profesional",
-        "text": "Estándares de hotel aplicados a casas privadas, de la llegada a la salida."
-      },
-      "detail": {
-        "title": "Atención al detalle",
-        "text": "Lo pequeño, bien hecho siempre: una luz que funciona, un kit de bienvenida completo, una respuesta a tiempo."
-      },
-      "care": {
-        "title": "Cuidado de la propiedad",
-        "text": "Mantenimiento preventivo e inspecciones periódicas que protegen la casa con el tiempo."
-      },
-      "transparency": {
-        "title": "Comunicación transparente",
-        "text": "El propietario sabe qué pasa con su propiedad y por qué."
-      }
-    },
-    "stories": {
-      "eyebrow": "Historias de huéspedes",
-      "title": "En sus palabras"
-    },
-    "ownerCta": {
+    "owners": {
       "eyebrow": "Para propietarios",
-      "title": "Las propiedades excepcionales merecen un cuidado excepcional.",
-      "text": "Cuéntenos sobre su casa. La revisamos con usted y le explicamos cómo la administraríamos.",
-      "cta": "Solicitar una consulta"
+      "title": "Cuidado atento para propiedades en La Fortuna.",
+      "text": "Conozca nuestro enfoque personalizado para administrar alquileres vacacionales en La Fortuna.",
+      "cta": "Conozca la administración"
     }
   },
   "pm": {
@@ -205,11 +152,11 @@
         },
         "channels": {
           "title": "Gestión en Airbnb y Booking.com",
-          "text": "Calendarios, mensajes, reseñas y configuración gestionados en cada plataforma."
+          "text": "Gestión activa de calendarios, mensajes, reseñas y configuración en las principales plataformas de reserva, incluidas Airbnb y Booking.com."
         },
         "pricing": {
           "title": "Tarifas dinámicas",
-          "text": "Precios por noche ajustados según temporada, demanda, eventos y ritmo de reservas."
+          "text": "Tarifas por noche ajustadas según temporada, demanda local, eventos y ritmo de reservas."
         },
         "revenue": {
           "title": "Optimización de ingresos",
@@ -217,7 +164,7 @@
         },
         "reporting": {
           "title": "Reportes al propietario",
-          "text": "Estados periódicos de reservas, ingresos y gastos, con contexto."
+          "text": "Estados periódicos y claros de reservas, ingresos y gastos, con contexto."
         },
         "communication": {
           "title": "Comunicación con huéspedes",
@@ -476,6 +423,7 @@
   },
   "concierge": {
     "categories": {
+      "curated-combinations": "Experiencias combinadas",
       "adventure-nature": "Aventura y naturaleza",
       "wellness": "Bienestar y descanso",
       "private-dining": "Gastronomía privada",
@@ -485,6 +433,7 @@
       "work-gather": "Trabajo y encuentros"
     },
     "categoryText": {
+      "curated-combinations": "Recorridos que combinan los paisajes, la vida silvestre y la cultura local del Arenal.",
       "adventure-nature": "El volcán, los ríos, los bosques y la fauna que hacen única a la región.",
       "wellness": "Aguas termales, masajes y tiempo para bajar el ritmo.",
       "private-dining": "Buena comida preparada en casa, a su ritmo.",
@@ -560,6 +509,7 @@
       "overviewDescription": "Descubra espacios privados de trabajo y una sala versátil para reunirse en La Fortuna, Costa Rica.",
       "spaceDescription": "{name}, un espacio privado y flexible de Harmony en La Fortuna, Costa Rica."
     },
+    "imagePlaceholder": "Imagen ilustrativa pendiente",
     "overview": {
       "eyebrow": "Trabajo y encuentros · La Fortuna",
       "title": "Harmony",
