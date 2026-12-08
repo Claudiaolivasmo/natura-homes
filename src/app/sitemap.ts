@@ -9,6 +9,8 @@ export const dynamic = "force-static";
 const staticPaths = [
   "/", "/property-management", "/vacation-rentals", "/concierge", "/real-estate", "/about-contact", "/privacy", "/terms",
   "/experiences/harmony", "/experiences/harmony/kairos", "/experiences/harmony/prisma", "/experiences/harmony/agora",
+  "/properties/augusto-riverside-bungalows", "/properties/augusto-riverside-bungalows/morpho",
+  "/properties/augusto-riverside-bungalows/motmot", "/properties/augusto-riverside-bungalows/hummingbird",
 ];
 
 function entry(path: string, priority: number): MetadataRoute.Sitemap[number][] {

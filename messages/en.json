@@ -335,7 +335,26 @@
     "washer-and-dryer": "Washer and dryer",
     "on-site-parking": "On-site parking",
     "electric-vehicle-charger": "Electric vehicle charger",
-    "self-check-in": "Self check-in"
+    "self-check-in": "Self check-in",
+    "bedrooms": "Bedrooms",
+    "beds": "Beds",
+    "fullBathroom": "Full bathroom",
+    "outdoorShower": "Outdoor shower",
+    "privateJacuzzi": "Private jacuzzi",
+    "suspendedNet": "Suspended outdoor lounging net",
+    "riversideSetting": "Riverside setting",
+    "forestSetting": "Tropical forest setting",
+    "forestViews": "Tropical forest views",
+    "riverAccess": "Shared access to the river",
+    "riverSounds": "Sounds of the nearby river",
+    "treetopJacuzzi": "Private elevated treetop jacuzzi",
+    "fullyEquippedKitchen": "Fully equipped kitchen",
+    "privateParking": "Private parking",
+    "coveredParking": "Private covered parking beneath the bungalow",
+    "uncoveredParking": "Private uncovered parking",
+    "openConcept": "Open-concept layout",
+    "privateBedrooms": "Two private bedrooms",
+    "separateLivingArea": "Separate living area"
   },
   "gallery": {
     "openItem": "Open image {current} of {total}, {title}",
@@ -502,6 +521,74 @@
     "backToConcierge": "Back to Concierge",
     "allExperiences": "All Experiences",
     "noExperiences": "No experiences available"
+  },
+  "augusto": {
+    "overview": {
+      "eyebrow": "A riverside collection · Costa Rica",
+      "subtitle": "A boutique riverside retreat immersed in nature.",
+      "bungalowsTitle": "Discover our bungalows",
+      "bungalowsLede": "Three independent private stays surrounded by the natural beauty of Costa Rica.",
+      "exploreBungalow": "Explore bungalow",
+      "sharedTitle": "A shared sense of place",
+      "locationText": "{name} is in {city}, {region}, {country}, surrounded by tropical nature, with a shared riverside area for guests. Downtown La Fortuna is approximately {distance} km away, around a {driveTime}-minute drive.",
+      "availabilityTitle": "A stay shaped around you",
+      "availabilityText": "Natura Homes’ concierge team can help with availability questions and personalized guest requests.",
+      "availabilityCta": "Contact Natura Homes",
+      "inquiryMessage": "I’d like to ask about Augusto Riverside Bungalows."
+    },
+    "collection": {
+      "unitCount": "Three private bungalows",
+      "explore": "Explore collection"
+    },
+    "shared": {
+      "items": {
+        "riverside": "Tropical nature and a shared riverside area",
+        "riverAccess": "Shared river access for guests staying at Augusto Riverside Bungalows",
+        "privacy": "Privacy and tranquility",
+        "architecture": "Contemporary architecture with rustic elements",
+        "wildlife": "Tropical flora and wildlife",
+        "concierge": "Personalized concierge services from Natura Homes"
+      }
+    },
+    "common": {
+      "breadcrumb": "Breadcrumb",
+      "facts": {
+        "guests": "Maximum guests",
+        "guestsValue": "{count} guests",
+        "bedrooms": "Bedrooms",
+        "bedroomsValue": "{count} bedrooms",
+        "beds": "Beds",
+        "bedsValue": "{count} beds",
+        "bathroom": "Full bathroom",
+        "bathroomValue": "{count} full bathroom",
+        "pendingConfirmation": "To be confirmed"
+      },
+      "overviewTitle": "A private nature retreat",
+      "amenitiesTitle": "Confirmed features",
+      "sleepingTitle": "Sleeping arrangements",
+      "sleeping": {
+        "bed": "{count, plural, one {# bed} other {# beds}}",
+        "sofaBed": "{count, plural, one {# sofa bed} other {# sofa beds}}"
+      },
+      "layoutTitle": "Accommodation layout",
+      "guestAccessTitle": "Guest access",
+      "locationTitle": "Location",
+      "locationText": "{name} is in {city}, {region}, {country}, approximately {distance} km from downtown La Fortuna, a {driveTime}-minute drive.",
+      "gallery": "A closer look",
+      "exploreOther": "Explore other bungalows"
+    },
+    "booking": {
+      "title": "Availability and booking",
+      "description": "Booking links are not available yet. Contact Natura Homes to ask about availability for each bungalow.",
+      "airbnb": "View on Airbnb",
+      "bookingCom": "View on Booking.com",
+      "inquiry": "Ask about availability",
+      "whatsapp": "WhatsApp",
+      "conciergeTitle": "Natura Homes concierge",
+      "conciergeText": "As part of your stay, Natura Homes provides complimentary personalized travel assistance before and during your visit, including local recommendations, itinerary help and activity coordination based on your interests. Selected local providers offer preferential rates. Tours, transportation and other paid experiences are arranged separately and are not complimentary.",
+      "inquiryTitle": "Ask about {name}",
+      "inquiryText": "Share your dates and number of guests, and Natura Homes will follow up personally."
+    }
   },
   "harmony": {
     "meta": {

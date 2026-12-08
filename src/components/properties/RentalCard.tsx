@@ -31,7 +31,7 @@ export function RentalCard({ rental, ratio = "4 / 5", sizes = "(min-width: 1024p
         <div className="min-w-0">
           <p className="eyebrow text-mist">{rental.location}</p>
           <H className="mt-2 text-display-sm">
-            <Link href={`/vacation-rentals/${rental.slug}`} className="after:absolute after:inset-0 after:content-['']">
+            <Link href={rental.href ?? `/vacation-rentals/${rental.slug}`} className="after:absolute after:inset-0 after:content-['']">
               {rental.name}
             </Link>
           </H>
@@ -45,6 +45,14 @@ export function RentalCard({ rental, ratio = "4 / 5", sizes = "(min-width: 1024p
       {facts.length > 0 && (
         <p className="mt-3 text-[0.875rem] text-mist">{facts.join("  ·  ")}</p>
       )}
+      {rental.collectionLabel && (
+        <p className="mt-3 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-ink">
+          {rental.collectionLabel}
+        </p>
+      )}
+      {rental.description && (
+        <p className="mt-3 max-w-lg text-[0.875rem] leading-relaxed text-mist">{rental.description}</p>
+      )}
       {rental.keyFeatures.length > 0 && (
         <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[0.8125rem] text-ink/80">
           {rental.keyFeatures.map((f) => (
@@ -55,7 +63,7 @@ export function RentalCard({ rental, ratio = "4 / 5", sizes = "(min-width: 1024p
         </ul>
       )}
       <p className="mt-4 text-[0.75rem] font-semibold uppercase tracking-[0.18em] text-ink">
-        <span className="link-line">{t("viewProperty")}</span>
+        <span className="link-line">{rental.actionLabel ?? t("viewProperty")}</span>
       </p>
     </article>
   );

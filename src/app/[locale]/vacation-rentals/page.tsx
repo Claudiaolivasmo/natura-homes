@@ -6,7 +6,7 @@ import { RentalCatalog } from "@/components/properties/RentalCatalog";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getVacationRentals } from "@/lib/content";
 import { toRentalCard } from "@/lib/view-models";
-import { asLocale } from "@/lib/i18n-content";
+import { asLocale, localize } from "@/lib/i18n-content";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbSchema } from "@/lib/structured-data";
 
@@ -22,8 +22,18 @@ export default async function VacationRentalsPage({ params }: { params: Promise<
   const locale = asLocale((await params).locale);
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "rentals" });
+  const tCollection = await getTranslations({ locale, namespace: "augusto" });
   const tNav = await getTranslations({ locale, namespace: "nav" });
-  const rentals = (await getVacationRentals()).map((r) => toRentalCard(r, locale));
+  const rentals = (await getVacationRentals()).map((r) => {
+    const card = toRentalCard(r, locale);
+    if (r.slug !== "cabanas-don-augusto") return card;
+    return {
+      ...card,
+      description: localize(r.summary, locale),
+      collectionLabel: tCollection("collection.unitCount"),
+      actionLabel: tCollection("collection.explore"),
+    };
+  });
 
   return (
     <>

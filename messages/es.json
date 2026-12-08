@@ -335,7 +335,26 @@
     "washer-and-dryer": "Lavadora y secadora",
     "on-site-parking": "Estacionamiento en la propiedad",
     "electric-vehicle-charger": "Cargador para vehículo eléctrico",
-    "self-check-in": "Llegada autónoma"
+    "self-check-in": "Llegada autónoma",
+    "bedrooms": "Habitaciones",
+    "beds": "Camas",
+    "fullBathroom": "Baño completo",
+    "outdoorShower": "Ducha exterior",
+    "privateJacuzzi": "Jacuzzi privado",
+    "suspendedNet": "Malla colgante exterior para descansar",
+    "riversideSetting": "Entorno junto al río",
+    "forestSetting": "Entorno de bosque tropical",
+    "forestViews": "Vistas al bosque tropical",
+    "riverAccess": "Acceso compartido al río",
+    "riverSounds": "Sonido del río cercano",
+    "treetopJacuzzi": "Jacuzzi privado elevado entre las copas de los árboles",
+    "fullyEquippedKitchen": "Cocina completamente equipada",
+    "privateParking": "Parqueo privado",
+    "coveredParking": "Parqueo privado techado debajo del bungaló",
+    "uncoveredParking": "Parqueo privado sin techo",
+    "openConcept": "Distribución de concepto abierto",
+    "privateBedrooms": "Dos habitaciones privadas",
+    "separateLivingArea": "Sala independiente"
   },
   "gallery": {
     "openItem": "Abrir imagen {current} de {total}, {title}",
@@ -502,6 +521,74 @@
     "backToConcierge": "Volver a Concierge",
     "allExperiences": "Todas las experiencias",
     "noExperiences": "No hay experiencias disponibles"
+  },
+  "augusto": {
+    "overview": {
+      "eyebrow": "Una colección junto al río · Costa Rica",
+      "subtitle": "Un refugio boutique junto al río, inmerso en la naturaleza.",
+      "bungalowsTitle": "Conozca nuestros bungalós",
+      "bungalowsLede": "Tres estadías independientes y privadas, rodeadas de la belleza natural de Costa Rica.",
+      "exploreBungalow": "Explorar bungaló",
+      "sharedTitle": "Un entorno en común",
+      "locationText": "{name} se encuentra en {city}, {region}, {country}, rodeado de naturaleza tropical y con un área compartida junto al río para sus huéspedes. El centro de La Fortuna está aproximadamente a {distance} km, a unos {driveTime} minutos en auto.",
+      "availabilityTitle": "Una estadía a su medida",
+      "availabilityText": "El equipo de concierge de Natura Homes puede ayudarle con consultas de disponibilidad y solicitudes personalizadas.",
+      "availabilityCta": "Contactar a Natura Homes",
+      "inquiryMessage": "Quisiera consultar sobre Augusto Riverside Bungalows."
+    },
+    "collection": {
+      "unitCount": "Tres bungalós privados",
+      "explore": "Explorar colección"
+    },
+    "shared": {
+      "items": {
+        "riverside": "Naturaleza tropical y un área compartida junto al río",
+        "riverAccess": "Acceso compartido al río para quienes se hospedan en Augusto Riverside Bungalows",
+        "privacy": "Privacidad y tranquilidad",
+        "architecture": "Arquitectura contemporánea con elementos rústicos",
+        "wildlife": "Flora y vida silvestre tropical",
+        "concierge": "Atención personalizada de concierge de Natura Homes"
+      }
+    },
+    "common": {
+      "breadcrumb": "Ruta de navegación",
+      "facts": {
+        "guests": "Capacidad máxima",
+        "guestsValue": "{count} huéspedes",
+        "bedrooms": "Habitaciones",
+        "bedroomsValue": "{count} habitaciones",
+        "beds": "Camas",
+        "bedsValue": "{count} camas",
+        "bathroom": "Baño completo",
+        "bathroomValue": "{count} baño completo",
+        "pendingConfirmation": "Por confirmar"
+      },
+      "overviewTitle": "Un refugio privado en la naturaleza",
+      "amenitiesTitle": "Características confirmadas",
+      "sleepingTitle": "Distribución para dormir",
+      "sleeping": {
+        "bed": "{count, plural, one {# cama} other {# camas}}",
+        "sofaBed": "{count, plural, one {# sofá cama} other {# sofás cama}}"
+      },
+      "layoutTitle": "Distribución del alojamiento",
+      "guestAccessTitle": "Acceso de los huéspedes",
+      "locationTitle": "Ubicación",
+      "locationText": "{name} se encuentra en {city}, {region}, {country}, aproximadamente a {distance} km del centro de La Fortuna, a {driveTime} minutos en auto.",
+      "gallery": "Un vistazo más de cerca",
+      "exploreOther": "Conozca los otros bungalós"
+    },
+    "booking": {
+      "title": "Disponibilidad y reservas",
+      "description": "Los enlaces de reserva aún no están disponibles. Contacte a Natura Homes para consultar la disponibilidad de cada bungaló.",
+      "airbnb": "Ver en Airbnb",
+      "bookingCom": "Ver en Booking.com",
+      "inquiry": "Consultar disponibilidad",
+      "whatsapp": "WhatsApp",
+      "conciergeTitle": "Concierge de Natura Homes",
+      "conciergeText": "Como parte de su estadía, Natura Homes brinda asistencia de viaje personalizada sin costo antes y durante su visita, con recomendaciones locales, ayuda para planificar el itinerario y coordinación de actividades según sus intereses. Algunos proveedores locales ofrecen tarifas preferenciales. Los tours, el transporte y otras experiencias con costo se coordinan por separado y no son gratuitos.",
+      "inquiryTitle": "Consultar por {name}",
+      "inquiryText": "Comparta sus fechas y la cantidad de huéspedes; Natura Homes le responderá personalmente."
+    }
   },
   "harmony": {
     "meta": {

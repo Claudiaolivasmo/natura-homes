@@ -10,6 +10,10 @@ import { formatLocation } from "./format";
 export interface RentalCardData {
   slug: string;
   name: string;
+  href?: string;
+  description?: string;
+  collectionLabel?: string;
+  actionLabel?: string;
   location: string;
   city: string;
   bedrooms: number | null;
@@ -25,6 +29,7 @@ export function toRentalCard(r: VacationRental, locale: string): RentalCardData 
   return {
     slug: r.slug,
     name: r.name,
+    href: r.slug === "cabanas-don-augusto" ? "/properties/augusto-riverside-bungalows" : undefined,
     location: formatLocation(r.location),
     city: r.location.city,
     bedrooms: r.bedrooms,
