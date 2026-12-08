@@ -354,7 +354,19 @@
     "uncoveredParking": "Parqueo privado sin techo",
     "openConcept": "Distribución de concepto abierto",
     "privateBedrooms": "Dos habitaciones privadas",
-    "separateLivingArea": "Sala independiente"
+    "separateLivingArea": "Sala independiente",
+    "entirePrivateHome": "Casa privada completa",
+    "coveredOutdoorEntertainmentArea": "Área de entretenimiento exterior techada",
+    "coveredOutdoorLounge": "Espacio exterior techado para descansar",
+    "outdoorDiningArea": "Área de comedor al aire libre",
+    "minibar": "Bar con refrigerador para bebidas",
+    "pingPongTable": "Mesa de ping-pong",
+    "hammock": "Hamaca",
+    "smartTVs": "Televisores inteligentes",
+    "readingArea": "Espacio de lectura",
+    "fencedProperty": "Propiedad completamente cercada",
+    "hotWater": "Agua fría y caliente",
+    "volcanoViewsWeatherPermitting": "Vistas al volcán Arenal, si el clima lo permite"
   },
   "gallery": {
     "openItem": "Abrir imagen {current} de {total}, {title}",

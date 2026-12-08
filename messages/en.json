@@ -354,7 +354,19 @@
     "uncoveredParking": "Private uncovered parking",
     "openConcept": "Open-concept layout",
     "privateBedrooms": "Two private bedrooms",
-    "separateLivingArea": "Separate living area"
+    "separateLivingArea": "Separate living area",
+    "entirePrivateHome": "Entire private home",
+    "coveredOutdoorEntertainmentArea": "Covered outdoor entertainment area",
+    "coveredOutdoorLounge": "Covered outdoor lounge",
+    "outdoorDiningArea": "Outdoor dining area",
+    "minibar": "Bar area with beverage refrigerator",
+    "pingPongTable": "Ping-pong table",
+    "hammock": "Hammock",
+    "smartTVs": "Smart TVs",
+    "readingArea": "Reading area",
+    "fencedProperty": "Fully fenced property",
+    "hotWater": "Hot and cold water",
+    "volcanoViewsWeatherPermitting": "Arenal Volcano views, weather permitting"
   },
   "gallery": {
     "openItem": "Open image {current} of {total}, {title}",
